@@ -1,2 +1,2 @@
-Welcome to the DawnOfTheCollegian wiki!
+## Welcome to the DawnOfTheCollegian wiki!
 ![](https://images.discordapp.net/.eJwdyMsNwyAMANBdGICPDbjOMhUCRJCSEIHbS9XdK_Ud30e95qE2tYvcazOm9JXHLHrJmKlV3cZoR013XzqP0ySRlPezXrIMEEVAz86G-GDkAP9CpBAt2UjeI5hZc-3vWp4OwXpPzA4dWEZ9X019f5ShJrs.SCS4QfCa4CLs9gWu-wuOjceHnK4?width=793&height=424)
